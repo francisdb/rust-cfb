@@ -106,6 +106,11 @@ impl<F> Allocator<F> {
         self.sectors.inner()
     }
 
+    /// The number of entries in the FAT.
+    pub fn fat_len(&self) -> usize {
+        self.fat.len()
+    }
+
     pub fn sector_len(&self) -> usize {
         self.sectors.sector_len()
     }
